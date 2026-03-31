@@ -28,7 +28,7 @@ mason_lspconfig.setup({
         'jsonls',
         'eslint',
         'intelephense',
-        'dartls',
+        'dart',
         'pyright',
         'lua_ls',
     },
